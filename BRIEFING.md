@@ -13,7 +13,7 @@ Use SÓ os fatos abaixo (tirados dos anúncios e do Instagram oficial). Não cri
 - Produto: **lotes** no Parque Equitativa (Duque de Caxias). Lotes a partir de 200 m².
 - Entrada facilitada. Parcelamento direto com a loteadora em até 204x. Opções de até 48x sem juros e sem correção. Sem consulta ao SPC e Serasa.
 - Lazer completo: academia climatizada e espaço funcional; quadras esportivas e campo de futebol; salão de festas e quiosque com churrasqueira; pet place e playgrounds; pista de caminhada, áreas verdes e espaços de convivência; acesso controlado.
-- Lançamento: 26 de novembro, às 8h.
+- Lançamento: 26 de novembro, às 8h (já lançado; selo da LP agora "Lançou em 26/11 · fale com a Djan").
 - WhatsApp: (21) 92008-0568 → `5521920080568`.
 - Rodapé: **"Djan Imóveis · Duque de Caxias/RJ"** (sem CRECI e sem endereço). Link Instagram https://www.instagram.com/djanimoveis/.
 - Imagens: em `_incoming/*.webp.b64` (base64). Decodifique para `public/assets/` (`base64 -d`), depois **apague a pasta `_incoming/`** no mesmo commit. `foto-1` tem o telefone (21) 92008-0568 impresso na arte e **não deve ser usada na página** (permite pular o filtro). Use só `foto-2` (pergolado renderizado), com legenda "Imagem ilustrativa". `criativo-204x` é a arte do anúncio. `foto-3..5` são miniaturas pequenas (311px) — use só pequenas ou não use. `logo.webp` é 151px (use até ~64px de altura).
@@ -21,7 +21,7 @@ Use SÓ os fatos abaixo (tirados dos anúncios e do Instagram oficial). Não cri
 ## Estrutura da página (simples, uma página só, mobile-first, rápida, PT-BR)
 Página única e direta. Sem seções extras (sem lista de lazer, sem FAQ, sem "por que é acessível", sem presentão, sem CRECI, sem endereço).
 
-1. Hero: logo, selo "Lançamento 26/11 às 8h", título sobre o lote no Residencial Jardim Europa (Parque Equitativa, Duque de Caxias), **card de condições** em destaque: "Entrada a partir de R$ 14 mil, parcelada" + "Parcelas a partir de R$ 1.000" (com as linhas de apoio: ex. 5x de R$ 2.800; financiamento só depois da entrada paga), e lista curta só com: lotes a partir de 200 m²; parcelamento direto com a loteadora em até 204x; opções de até 48x sem juros e sem correção; sem consulta ao SPC e Serasa.
+1. Hero: logo, selo "Lançou em 26/11 · fale com a Djan", título sobre o lote no Residencial Jardim Europa (Parque Equitativa, Duque de Caxias), **card de condições** em destaque: "Entrada a partir de R$ 14 mil, parcelada" + "Parcelas a partir de R$ 1.000" (com as linhas de apoio: ex. 5x de R$ 2.800; financiamento só depois da entrada paga), e lista curta só com: lotes a partir de 200 m²; parcelamento direto com a loteadora em até 204x; opções de até 48x sem juros e sem correção; sem consulta ao SPC e Serasa.
 2. Uma foto (somente foto-2) com legenda "Imagem ilustrativa". Não use foto-1: o telefone do WhatsApp está impresso na arte.
 3. **Filtro + formulário** (seção id="filtro"), logo abaixo das fotos:
    - Pergunta obrigatória (radio): "Uma entrada a partir de R$ 14 mil, parcelada (ex.: 5x de R$ 2.800), e depois parcelas a partir de R$ 1.000 cabem no seu planejamento?" → "Estou de acordo" / "Não no momento".
