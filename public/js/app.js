@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   var WA = '5521920080568';
-  var MSG = 'Olá! Vim pelo site e estou de acordo com a entrada a partir de R$ 15.000 parcelada e as parcelas a partir de R$ 1.000. Quero saber mais sobre os lotes no Residencial Jardim Europa.';
+  var MSG = 'Olá! Vim pelo site e quero saber mais sobre os lotes no Residencial Jardim Europa. Vi que a entrada é a partir de 5x de R$ 3.000,00, com duas opções de parcelamento: plano de 204x com parcelas a partir de R$ 1.000,00 ou 84x sem juros com parcelas de R$ 2.500,00. Podem me passar as opções disponíveis?';
   var $ = function (id) { return document.getElementById(id); };
   var form = $('lead-form');
   var painelSim = $('painel-sim'), painelNao = $('painel-nao');
